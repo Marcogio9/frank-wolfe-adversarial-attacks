@@ -6,7 +6,7 @@ A clean PyTorch implementation of **Frank-Wolfe (Conditional Gradient)** adversa
 
 Instead of projecting perturbations back onto the $\ell_\infty$ ball at every step (as in PGD), Frank-Wolfe methods use a **Linear Minimization Oracle (LMO)**:
 
-$$s_t = x_t - \varepsilon \cdot \operatorname{sign}(\nabla_x \mathcal{L}(x_t, y))$$
+$$s_t = x_t - \varepsilon \cdot \text{sign}(\nabla_x \mathcal{L}(x_t, y))$$
 
 and take convex combinations within the feasible set, clamped to $[0, 1]$.
 
