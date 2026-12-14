@@ -75,6 +75,12 @@ python attack.py --dataset chinese --method pfw --eps 0.1 --target 5 --num-sampl
 python train.py --dataset numbers --epochs 10 --lr 5e-4 --output numbers.pth
 ```
 
-## Visual Examples
+## Results & Visual Examples
+
+### Attack Success Rate vs. Perturbation Strength ($\varepsilon$)
+
+![Attack Success Rate vs Epsilon](img/epsilon.png)
+
+### Adversarial Examples
 
 ![Adversarial Examples](img/examples.png)
